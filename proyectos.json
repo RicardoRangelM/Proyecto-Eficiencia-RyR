@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Creador de Servidores Minecraft",
+    "descripcion": "El mejor hosting gratis",
+    "descarga": "https://www.mediafire.com/file/v5nqoeboy4zvgzd/launcher.py/file",
+    "etiqueta": "Launcher"
+  },
+  {
+    "titulo": "Matematicas Interactivas y divertidas",
+    "descripcion": "Juego matematico, para fomentar el calculo y el analisis",
+    "descarga": "https://proyectoeficienciamateditionryr.netlify.app/",
+    "etiqueta": "Proyecto Eficiencia Matedition"
+  },
+  {
+    "titulo": "Organizacion Eficiente",
+    "descripcion": "Alguna vez, haz tenido tantas tareas que no sabes como organizarlas? este proyecto es para ti",
+    "descarga": "https://proyectoeficienciarr.netlify.app/",
+    "etiqueta": "Proyecto Eficiencia Taredition"
+  }
+]
